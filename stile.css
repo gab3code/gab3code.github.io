@@ -1,0 +1,68 @@
+/* Pagine di Gelatine Pop: stessa notte viola del gioco. Il carattere Fredoka è nel sito (licenza OFL, fonts/OFL.txt):
+   nessuna richiesta a servizi esterni, quindi nessun dato dei visitatori esce da GitHub Pages. */
+@font-face {
+  font-family: "Fredoka";
+  src: url("/fonts/Fredoka.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
+:root {
+  --notte: #1b1450;
+  --notte-2: #241760;
+  --scheda: rgba(36, 28, 92, 0.72);
+  --bordo: rgba(255, 255, 255, 0.14);
+  --testo: #f3f0ff;
+  --testo-2: #d4d0ee;
+  --oro: #ffd54a;
+  --verde: #6ef0a4;
+  --rosa: #ff7ab8;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--testo);
+  background:
+    radial-gradient(ellipse 80% 50% at 85% 0%, rgba(255, 122, 184, 0.16), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 10% 30%, rgba(63, 169, 255, 0.10), transparent 60%),
+    linear-gradient(180deg, var(--notte), var(--notte-2) 55%, #1a1044);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "PingFang TC", "Apple SD Gothic Neo", Roboto, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+h1, h2, h3, .marchio { font-family: "Fredoka", -apple-system, sans-serif; font-weight: 600; letter-spacing: 0.2px; }
+h1 { font-size: 2.1rem; line-height: 1.15; margin: 0.2em 0 0.3em; }
+h2 { font-size: 1.35rem; margin: 1.8em 0 0.4em; color: #fff; }
+h3 { font-size: 1.1rem; margin: 1.3em 0 0.3em; }
+p, li { color: var(--testo-2); }
+strong { color: var(--testo); }
+a { color: var(--oro); text-underline-offset: 3px; }
+.testa { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.testa img { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
+.marchio { font-size: 1.25rem; color: #fff; text-decoration: none; }
+.scheda {
+  background: var(--scheda);
+  border: 1px solid var(--bordo);
+  border-radius: 24px;
+  padding: 20px 22px;
+  margin: 18px 0;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+.lingue { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 4px; }
+.lingue a {
+  font-family: "Fredoka", sans-serif; font-weight: 500; font-size: 0.95rem;
+  padding: 6px 14px; border-radius: 999px; text-decoration: none;
+  color: var(--testo); background: rgba(255, 255, 255, 0.1); border: 1px solid var(--bordo);
+}
+.lingue a[aria-current="page"] { background: var(--oro); color: #1b1450; border-color: transparent; }
+.nota { font-size: 0.9rem; color: rgba(212, 208, 238, 0.75); }
+.contatto { font-family: "Fredoka", sans-serif; font-weight: 500; font-size: 1.15rem; color: #fff; }
+footer { margin-top: 40px; font-size: 0.85rem; color: rgba(212, 208, 238, 0.6); }
+footer a { color: rgba(212, 208, 238, 0.85); }
+ul { padding-left: 1.2em; }
+li { margin: 0.3em 0; }
+@media (max-width: 420px) {
+  body { font-size: 16px; }
+  h1 { font-size: 1.75rem; }
+  .scheda { padding: 16px; border-radius: 20px; }
+}
